@@ -1227,8 +1227,8 @@
     AOS.init({
       duration: 800,
       easing: 'ease-out-cubic',
-      once: false,
-      offset: 80
+      once: true,
+      offset: 50
     });
 
     // ===== CUSTOM CURSOR =====
@@ -1354,6 +1354,7 @@
         if (target) {
           e.preventDefault();
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(() => AOS.refresh(), 600);
         }
       });
     });
